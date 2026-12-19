@@ -116,7 +116,101 @@ Next Date: 29-02-2024
 ```
 
 ---
+## Day 02: Problem Statements and Specifications
+## Table Content
+- [Question 05: Quadratic Equation Roots Nature and Value Finder](#question-05-quadratic-equation-roots-nature-and-value-finder)
+- [Question 06: Hotel Room Tariff With Season, Weekend & Breakfast Rules](#question-06-hotel-room-tariff-with-season-weekend--breakfast-rules)
+- [Question 07: Three-Factor Loan Approval Risk Tier Screener](#question-07-three-factor-loan-approval-risk-tier-screener)
+## Question 05: Quadratic Equation Roots Nature and Value Finder
 
+### Scenario
+Engineering tutor Kabir checks quick quadratic test problems of the form $ax^2 + bx + c = 0$ (where $a \neq 0$, e.g., $a=1, b=-5, c=6$). Computing the discriminant ($D = b^2 - 4ac$) immediately determines whether two distinct real roots exist ($D > 0$), one repeated real root exists ($D = 0$), or no real roots exist ($D < 0$).
+
+### Problem Requirement
+Classify the roots of a quadratic equation using its discriminant and display real root values to two decimal places when they exist.
+
+### Rules Summary
+- **Discriminant:** $D = b^2 - 4ac$ (with $a \neq 0$).
+- **Cases:**
+  - $D > 0$: Prints two distinct real roots.
+  - $D = 0$: Prints one repeated real root.
+  - $D < 0$: Prints `'Complex (No Real Roots)'`.
+
+### Sample Input
+```text
+Coefficients: a = 1, b = -5, c = 6
+```
+
+### Sample Output
+```text
+Discriminant: 1.00 | Nature: Two Real Roots
+Root 1: 3.00 | Root 2: 2.00
+```
+
+---
+
+## Question 06: Hotel Room Tariff With Season, Weekend & Breakfast Rules
+
+### Scenario
+At LakeView Resort, nightly room charges depend on the room tier, seasonality, and optional add-ons:
+
+| Room Code | Room Type | Base Nightly Rate |
+| :---: | :--- | :--- |
+| `'S'` | Standard | Rs 2,500 |
+| `'D'` | Deluxe | Rs 4,000 |
+| `'U'` | Suite | Rs 7,000 |
+
+- **Peak Season:** Adds 25% onto the base nightly rate.
+- **Weekend Nights:** Adds Rs 500 per night.
+- **Breakfast (Optional):** Adds Rs 350 per night.
+
+### Problem Requirement
+Compute total multi-night hotel charges combining room tier, season uplift, weekend fee, and breakfast add-on. Estimate the 3-night total bill for a Peak-season Weekend Deluxe room with breakfast.
+
+### Rules Summary
+- **Base & Season:** Apply 25% peak uplift directly onto the base nightly rate.
+- **Per-Night Extras:** Add Rs 500 weekend fee and Rs 350 breakfast fee per night, then multiply by total nights.
+
+### Sample Input
+```text
+Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
+```
+
+### Sample Output
+```text
+Nightly Rate : Rs 5850.00
+3-Night Total: Rs 17550.00
+```
+
+---
+
+## Question 07: Three-Factor Loan Approval Risk Tier Screener
+
+### Scenario
+At ApexCredit Bank, credit officers review three applicant metrics before quoting interest rates: credit score (0-900), annual income, and monthly debt-to-income percentage.
+
+### Approval Rules
+1. **Rejected:** Credit score `< 600`.
+2. **Approved (Prime 9.0%):** Credit score `>= 750` AND debt ratio `<= 40%`.
+3. **Approved (Standard 11.5%):** Credit score `600-749` AND debt ratio `<= 35%` AND income `>= Rs 400,000`.
+4. **Manual Review:** All other combinations.
+
+### Problem Requirement
+Classify a loan application into Prime, Standard, Manual Review, or Rejected using the three financial measures. Screen an applicant with score 780, income Rs 900,000, and debt ratio 32%.
+
+### Rules Summary
+- **Priority Screening:** Reject `< 600` first; check Prime `>= 750` with debt `<= 40%`; check Standard `600-749` with debt `<= 35%` and income `>= 400000`; otherwise return Manual Review.
+- **Verdict:** Print the full decision label.
+
+### Sample Input
+```text
+Credit Score: 780 | Annual Income: Rs 900000 | Debt Ratio: 32%
+```
+
+### Sample Output
+```text
+Loan Decision: Approved (Prime 9.0%)
+```
 ## Question 04: Angle Between Hour Hand and Minute Hand
 
 ### Problem Requirement
