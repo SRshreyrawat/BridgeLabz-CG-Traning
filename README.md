@@ -116,6 +116,12 @@ Next Date: 29-02-2024
 ```
 
 ---
+## Question 04: Angle Between Hour Hand and Minute Hand
+
+### Problem Requirement
+Calculate the angle between the hour hand and the minute hand of a standard analog clock for a given time.
+
+---
 ## Day 02: Problem Statements and Specifications
 ## Table Content
 - [Question 05: Quadratic Equation Roots Nature and Value Finder](#question-05-quadratic-equation-roots-nature-and-value-finder)
@@ -211,9 +217,4 @@ Credit Score: 780 | Annual Income: Rs 900000 | Debt Ratio: 32%
 ```text
 Loan Decision: Approved (Prime 9.0%)
 ```
-## Question 04: Angle Between Hour Hand and Minute Hand
 
-### Problem Requirement
-Calculate the angle between the hour hand and the minute hand of a standard analog clock for a given time.
-
----
