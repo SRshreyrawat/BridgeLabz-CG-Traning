@@ -15,7 +15,7 @@ Nightly Rate : Rs 5850.00 3-Night Total: Rs 17550.00
 
 import java.util.Scanner;
 
-public class Question_02 {
+public class Question_02_HotelBillCalculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String roomType = sc.nextLine();

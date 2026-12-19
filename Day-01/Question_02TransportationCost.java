@@ -15,7 +15,7 @@ Zone Base Charge  : Rs 1080.00 Heavy Fee (10%)   : Rs 108.00 Hazard Escort Fee :
  */
 import java.util.*;
 
-public class Question_02 {
+public class Question_02TransportationCost {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         char zone = sc.next().charAt(0);

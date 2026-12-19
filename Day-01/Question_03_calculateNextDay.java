@@ -15,7 +15,7 @@ Next Date: 29-02-2024
  */
 
 import java.util.*;
-public class Question_03 {
+public class Question_03_calculateNextDay {
         public static void main(String[] args) {
             Scanner sc = new Scanner(System.in);
             int day = sc.nextInt();

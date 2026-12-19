@@ -19,7 +19,7 @@ Loan Decision: Approved (Prime 9.0%)
 
 import java.util.Scanner;
 
-public class Question_03 {
+public class Question_03_LoanApproval {
     public static void main(String[] args) {
         
         Scanner sc = new Scanner(System.in);

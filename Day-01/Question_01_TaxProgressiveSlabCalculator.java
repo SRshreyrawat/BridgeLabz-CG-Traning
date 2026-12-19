@@ -17,7 +17,7 @@ Base Tax       : Rs 100000.00 Cess (4%)      : Rs 4000.00 Total Tax      : Rs 10
  */
 import java.util.*;
 
-public class Question_01 {
+public class Question_01_TaxProgressiveSlabCalculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         double annualTaxableIncome = sc.nextDouble();

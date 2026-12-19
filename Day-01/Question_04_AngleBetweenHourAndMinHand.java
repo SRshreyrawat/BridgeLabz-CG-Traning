@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Question_04 {
+public class Question_04_AngleBetweenHourAndMinHand {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int hour = sc.nextInt();

@@ -15,7 +15,7 @@ Discriminant: 1.00 | Nature: Two Real Roots Root 1: 3.00 | Root 2: 2.00
 
 import java.util.Scanner;
 
-public class Question_01 {
+public class Question_01_FindRootsOfQuadraticEquation {
     public static void main(String[] args) {
       Scanner sc = new Scanner(System.in);
       int a = sc.nextInt();
