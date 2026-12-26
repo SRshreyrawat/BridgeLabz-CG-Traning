@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 /**
- 9. SmartThermostatSeasonalEnergyModeSelector
+SmartThermostatSeasonalEnergyModeSelector
 Scenario
 At GreenTower Offices, the facility panel selects an air-conditioning mode from season ('S' Summer, 'W' Winter) and current room temperature in Celsius.
 In Summer: >28 C triggers 'High Cool', 

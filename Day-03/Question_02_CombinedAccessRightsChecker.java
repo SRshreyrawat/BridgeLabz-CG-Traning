@@ -18,7 +18,6 @@ Code 5 -> View: Yes | Edit: No | Delete: Yes
  */
 
 
-
 import java.util.Scanner;
 
 public class Question_02_CombinedAccessRightsChecker {
@@ -42,7 +41,6 @@ public class Question_02_CombinedAccessRightsChecker {
 
         System.out.println("Code " + code + " -> View: " + view + " | Edit: " + edit + " | Delete: " + delete);
 
-        sc.close();
     }
 }
 
